@@ -30,13 +30,12 @@ st.write(
 
 @st.cache_resource
 def load_blip():
-
     processor = BlipProcessor.from_pretrained(
-        "./blip_processor"
+        "Salesforce/blip-image-captioning-base"
     )
 
     model = BlipForConditionalGeneration.from_pretrained(
-        "./blip_model"
+        "Salesforce/blip-image-captioning-base"
     )
 
     return processor, model
