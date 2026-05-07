@@ -1,4 +1,4 @@
-# Intelligent-Image-Understanding-with-Caption-Voice-and-Meme-Generation
+# AI Image Captioning System using BLIP Transformer
 
 This project is an AI-powered image captioning system built using BLIP and Streamlit. The application generates meaningful captions from uploaded images and also supports voice caption generation and meme-style caption creation.
 
