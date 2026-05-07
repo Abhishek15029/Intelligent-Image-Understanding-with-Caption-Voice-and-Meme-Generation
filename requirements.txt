@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+pillow
+gtts
+sentencepiece
+accelerate
+safetensors
